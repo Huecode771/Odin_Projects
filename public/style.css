@@ -1,0 +1,39 @@
+body {
+  font-family: Arial, sans-serif;
+  padding: 20px;
+}
+
+#library {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 1rem;
+  margin-top: 20px;
+}
+
+.book-card {
+  border: 1px solid #ccc;
+  padding: 1rem;
+  width: 200px;
+  background-color: #f9f9f9;
+  position: relative;
+}
+
+button {
+  margin-top: 10px;
+  cursor: pointer;
+}
+
+button.remove-btn {
+  color: white;
+  background-color: crimson;
+  border: none;
+  padding: 5px;
+}
+
+button.toggle-read-btn {
+  color: white;
+  background-color: #007bff;
+  border: none;
+  padding: 5px;
+  margin-top: 5px;
+}
